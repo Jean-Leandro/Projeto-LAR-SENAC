@@ -1,0 +1,394 @@
+
+.divFormGeral {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.divLateral {
+  background: #D3D2E2;
+  width: 350px;
+  padding: 40px 32px;
+  border-top-right-radius: 40px;
+  border-right: 2px solid #D3D2E2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.divConteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 40px 48px 0 48px;
+}
+
+.formAjuda {
+  max-width: 700px;
+  margin-bottom: 0;
+}
+
+.linhaInputs {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 18px;
+}
+
+.linhaInputs > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.formAjuda label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.formAjuda input[type="text"],
+.formAjuda input[type="email"] {
+  padding: 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fafbfc;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.checkboxGrupo {
+  margin-top: 24px;
+}
+
+.checkboxColunas {
+  display: flex;
+  gap: 48px;
+}
+
+.checkboxColunas > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ilustracaoDireita {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 400px;
+  max-width: 40vw;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.divFormBto {
+  display: flex;
+  gap: 40px;
+  position: absolute;
+  top: 24px;
+  right: 48px;
+  margin-bottom: 0; 
+  z-index: 2;
+}
+
+.divBto {
+  background: white;
+  border: none;
+  color: #222;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0 12px;
+  box-shadow: none;
+  outline: none;
+  transition: color 0.2s;
+}
+
+
+/* Botão Enviar estilizado para combinar com o layout */
+.botaoEnviar {
+  margin-top: 24px;
+  padding: 12px 36px;
+  background: #3498f3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(52, 152, 243, 0.08);
+  transition: background 0.2s, transform 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.botaoEnviar:hover,
+.botaoEnviar:focus {
+  background: #2176bd;
+  transform: translateY(-2px) scale(1.03);
+}
+
+
+/* ------------------------------------------------ */
+
+.instituicaoContainer {
+  display: flex;
+  min-height: 100vh;
+}
+
+.instituicaoAside {
+  background: #E6E6F6;
+  width: 140px;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 0;
+}
+
+.logoArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.logoImg {
+  width: 60px;
+  margin-bottom: 8px;
+}
+
+.logoText {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #A9A9DB;
+}
+
+.logoSub {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.menuNav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuNav li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  color: #222;
+  margin: 18px 0;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.menuNav li:hover {
+  color: #7CC1E4;
+}
+
+.menuBottom {
+  margin-top: 48px;
+  font-weight: bold;
+}
+
+.instituicaoMain {
+  flex: 1;
+  padding: 32px 48px 0 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.instituicaoTitulo {
+  font-size: 2.8rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 24px 0 0 0;
+}
+
+.instituicaoSubtitulo {
+  font-size: 1.1rem;
+  color: #444;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 32px auto;
+}
+
+.card {
+  border-radius: 16px;
+  box-shadow: 4px 8px 16px rgba(0,0,0,0.08);
+  padding: 32px 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 220px;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 8px 16px 32px rgba(0,0,0,0.12);
+}
+
+.cardIcon {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+}
+
+.cardTitulo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 40px 0 8px 0;
+}
+
+.cardDesc {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.cardBtn {
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 10px 24px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+
+.cardBtn:hover {
+  filter: brightness(0.92);
+  transform: scale(1.04);
+}
+
+
+/*Menu Lateral*/
+
+.container_cabecalho{
+    display: flex;
+    height: 100vh;
+   
+}
+
+.sidebar{
+    width: 250px;
+    background-color: #D4D3E3;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+
+
+/* LOGO MARCA */
+
+.logo_container{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 40px;
+}
+
+.logo_title{
+    padding: 0;
+    margin: 0;
+    color: #D3D2E2;
+    font-family: "Notable", sans-serif;
+    font-size: 30px;
+}
+
+.text_logo{
+    margin: 0;
+    padding: 0;
+    font-family: "Mulish", sans-serif;
+    font-size: 10px;
+    color: #000;
+}
+
+
+/* Menu */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+    margin-top: 50px;
+ 
+}
+.menu_filho{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.menu a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  transition: 0.3s;
+  font-family: "Economica", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.menu a:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+.menu img{
+    width: 200px;
+}
+
+.avatar{
+    display: flex;
+    gap: 20px;
+    
+    & img{
+        width: 20px;
+        
+    }
+    
+}
+.avatar_circulo{
+     display: flex;
+     gap: 10px;
+     margin: 20px;
+
+      & img{
+        width: 20px;
+        
+    }
+}
+
+
+.linhaInputs1 {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background-color: #fff;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.linhaInputs1:focus {
+  border-color: #999;
+}
